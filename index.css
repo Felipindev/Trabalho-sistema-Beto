@@ -1,0 +1,180 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+:root {
+    --background-color: #626a6e;
+    --text-font-color: #fff;
+    --texto-sobre: #ccc;
+    --sobre-span: #17367a;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: var(--background-color);
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--text-font-color);
+    margin: 15px;
+}
+
+.menu ul{
+    display: flex;
+    gap: 30px;  
+    list-style: none;
+}
+
+.menu a{
+    text-decoration: none;
+    color: black;
+}
+
+.sobre{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    height: 800px;
+
+    padding: 0 5%;
+}
+
+.sobre p{
+    margin-bottom: 30px;
+    color: var(--texto-sobre);
+}
+
+.sobre a {
+    color: var();
+}
+
+.texto-sobre{
+    width: 600px;
+}
+
+.texto-sobre h1{
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.texto-sobre span{
+    color: #17367a;
+}
+
+.texto-sobre h2{
+    font-size: 1.5rem;
+    color: var(--texto-sobre);
+    margin-bottom: 20px;
+}
+
+.hero-img img{
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    border: 5px solid #666;
+}
+
+.tabela-formacao{
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-collapse: collapse;
+    margin-top: 30px;
+}
+
+th{
+    background-color: var(--sobre-span);
+    color: white;
+}
+
+th, td{
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+.projetos {
+    padding: 0 5%;
+    height: 600px;
+    margin-top: 30px;
+}
+
+.projetos h2 {
+    margin: 20px;
+    color: var(--text-font-color);
+    font-size: 30px;
+}
+
+.grid-cards{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.card{
+    background-color: #f5f5f5;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+}
+
+.card .linha {
+    border: 1px solid var(--sobre-span);
+    margin-bottom: 15px;
+}
+
+.contato{
+    padding: 20px 10%;
+}
+
+.contato h2{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.formulario{
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    color: var(--text-font-color);
+}
+
+.campo{
+    display: flex;
+    flex-direction: column;
+}
+
+.campo label{
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.campo input,
+.campo textarea{
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.formulario button{
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: #2563EB;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
